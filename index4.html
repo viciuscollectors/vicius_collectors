@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto - Colección</title>
+    <style>
+        /* Variables de color idénticas para mantener la uniformidad global */
+        :root {
+            --bg-principal: #121214;
+            --bg-tarjeta: #1e1e24;
+            --acento: #ff4081; /* Rosa Neón */
+            --texto-blanco: #ffffff;
+            --texto-gris: #a0a0b0;
+        }
+
+        body {
+            background-color: var(--bg-principal);
+            color: var(--texto-blanco);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--acento);
+            margin-bottom: 5px;
+        }
+
+        .subtitulo-linea {
+            text-align: center;
+            color: #ff9800; /* Color naranja característico de Naruto */
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+
+        /* Menús de Navegación Fluidos */
+        nav {
+            max-width: 1200px;
+            margin: 0 auto 20px auto;
+        }
+
+        .menu-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .btn-nav {
+            background-color: var(--bg-tarjeta);
+            border: 1px solid #33333d;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-nav a {
+            display: block;
+            padding: 10px 18px;
+            color: var(--texto-blanco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-nav:hover, .btn-nav.activo {
+            background-color: var(--acento);
+            border-color: var(--acento);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 64, 129, 0.3);
+        }
+
+        /* Cuadrícula de la Galería */
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Tarjeta de cada Figura */
+        .tarjeta-figura {
+            background-color: var(--bg-tarjeta);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #2d2d35;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tarjeta-figura:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            border-color: #444450;
+        }
+
+        /* Contenedor de Imagen */
+        .foto-wrapper {
+            width: 100%;
+            height: 280px;
+            background-color: #25252b;
+            overflow: hidden;
+        }
+
+        .foto-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .tarjeta-figura:hover .foto-wrapper img {
+            transform: scale(1.05);
+        }
+
+        /* Información y Botón de Video */
+        .info-wrapper {
+            padding: 15px;
+            text-align: center;
+            background: linear-gradient(to top, #16161c, var(--bg-tarjeta));
+        }
+
+        .info-wrapper h3 {
+            margin: 0 0 12px 0;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            color: #ffffff;
+        }
+
+        .btn-video {
+            display: inline-block;
+            background-color: #e50914;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            width: 80%;
+        }
+
+        .btn-video:hover {
+            background-color: #b80710;
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Galería de Figuras</h1>
+    </header>
+
+    <!-- Menú Principal de Animes -->
+    <nav>
+        <ul class="menu-flex">
+            <li class="btn-nav"><a href="index.html">KIMETSU NO YAIBA</a></li>
+            <li class="btn-nav activo"><a href="index4.html">NARUTO</a></li>
+            <li class="btn-nav"><a href="index3.html">BOKU NO HERO</a></li>
+            <li class="btn-nav"><a href="index5.html">BLEACH</a></li>
+            <li class="btn-nav"><a href="index6.html">SAILOR MOON</a></li>
+            <li class="btn-nav"><a href="index7.html">JUJUTSU KAISEN</a></li>
+            <li class="btn-nav"><a href="index8.html">POP UP PARADE</a></li>
+            <li class="btn-nav"><a href="index9.html">SHAMAN KING</a></li>
+            <li class="btn-nav"><a href="index10.html">OTROS</a></li>
+        </ul>
+    </nav>
+
+    <!-- Subtítulo de la línea actual -->
+    <div class="subtitulo-linea">Vibration Stars</div>
+	
+    <!-- Galería en Cuadrícula Unificada -->
+    <main class="galeria-grid">
+
+        <!-- Bloque 1 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170855_Chrome.jpg" alt="Uzumaki Naruto">
+            </div>
+            <div class="info-wrapper">
+                <h3>Uzumaki Naruto</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/OwGRvUBjWGY">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170901_Chrome.jpg" alt="Uchiha Sasuke">
+            </div>
+            <div class="info-wrapper">
+                <h3>Uchiha Sasuke</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/3hVogg3jI9g">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170910_Chrome.jpg" alt="Hatake Kakashi">
+            </div>
+            <div class="info-wrapper">
+                <h3>Hatake Kakashi</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/QkY2QWK_wzU">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170920_Chrome.jpg" alt="Gaara">
+            </div>
+            <div class="info-wrapper">
+                <h3>Gaara</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/OwGRvUBjWGY">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <!-- Bloque 2 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170845_Chrome.jpg" alt="Uchiha Itachi">
+            </div>
+            <div class="info-wrapper">
+                <h3>Uchiha Itachi</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/GbuIY5GMrnc">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170947_Chrome.jpg" alt="Nara Shikamaru">
+            </div>
+            <div class="info-wrapper">
+                <h3>Nara Shikamaru</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/qx1MYZr9nKM">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_170956_Chrome.jpg" alt="Namikaze Minato">
+            </div>
+            <div class="info-wrapper">
+                <h3>Namikaze Minato</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/hw--0DbBQxE">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_171005_Chrome.jpg" alt="Kakashi Hatake II">
+            </div>
+            <div class="info-wrapper">
+                <h3>Kakashi Hatake II</h3>
+                <a class="btn-video" target="_blank" href="https://youtu.be/SZpAvQntbzA">LINK FIGURA</a>
+            </div>
+        </article>
+
+        <!-- Bloque 3 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_171011_Chrome.jpg" alt="Uzumaki Naruto II">
+            </div>
+            <div class="info-wrapper">
+                <h3>Uzumaki Naruto II</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_171019_Chrome.jpg" alt="Hyuuga Hinata">
+            </div>
+            <div class="info-wrapper">
+                <h3>Hyuuga Hinata</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="naruto/Screenshot_20240721_171026_Chrome.jpg" alt="Uchiha Itachi II">
+            </div>
+            <div class="info-wrapper">
+                <h3>Uchiha Itachi II</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>

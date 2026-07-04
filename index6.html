@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sailor Moon - Colección</title>
+    <style>
+        /* Variables de color idénticas para mantener la uniformidad global */
+        :root {
+            --bg-principal: #121214;
+            --bg-tarjeta: #1e1e24;
+            --acento: #ff4081; /* Rosa Neón */
+            --texto-blanco: #ffffff;
+            --texto-gris: #a0a0b0;
+        }
+
+        body {
+            background-color: var(--bg-principal);
+            color: var(--texto-blanco);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            color: var(--acento);
+            margin-bottom: 5px;
+        }
+
+        .subtitulo-linea {
+            text-align: center;
+            color: #ff527b; /* Rosa mágico brillante para Glitter & Glamours */
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+
+        /* Menús de Navegación Fluidos */
+        nav {
+            max-width: 1200px;
+            margin: 0 auto 20px auto;
+        }
+
+        .menu-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .btn-nav {
+            background-color: var(--bg-tarjeta);
+            border: 1px solid #33333d;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-nav a {
+            display: block;
+            padding: 10px 18px;
+            color: var(--texto-blanco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-nav:hover, .btn-nav.activo {
+            background-color: var(--acento);
+            border-color: var(--acento);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 64, 129, 0.3);
+        }
+
+        /* Cuadrícula de la Galería */
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Tarjeta de cada Figura */
+        .tarjeta-figura {
+            background-color: var(--bg-tarjeta);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #2d2d35;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tarjeta-figura:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            border-color: #444450;
+        }
+
+        /* Contenedor de Imagen */
+        .foto-wrapper {
+            width: 100%;
+            height: 280px;
+            background-color: #25252b;
+            overflow: hidden;
+        }
+
+        .foto-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .tarjeta-figura:hover .foto-wrapper img {
+            transform: scale(1.05);
+        }
+
+        /* Información y Botón de Video */
+        .info-wrapper {
+            padding: 15px;
+            text-align: center;
+            background: linear-gradient(to top, #16161c, var(--bg-tarjeta));
+        }
+
+        .info-wrapper h3 {
+            margin: 0 0 10px 0;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            color: #ffffff;
+        }
+
+        .btn-video {
+            display: inline-block;
+            background-color: #e50914;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            width: 80%;
+        }
+
+        .btn-video:hover {
+            background-color: #b80710;
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mi Galería de Figuras</h1>
+    </header>
+
+    <!-- Menú Principal de Animes -->
+    <nav>
+        <ul class="menu-flex">
+            <li class="btn-nav"><a href="index.html">KIMETSU NO YAIBA</a></li>
+            <li class="btn-nav"><a href="index4.html">NARUTO</a></li>
+            <li class="btn-nav"><a href="index3.html">BOKU NO HERO</a></li>
+            <li class="btn-nav"><a href="index5.html">BLEACH</a></li>
+            <li class="btn-nav activo"><a href="index6.html">SAILOR MOON</a></li>
+            <li class="btn-nav"><a href="index7.html">JUJUTSU KAISEN</a></li>
+            <li class="btn-nav"><a href="index8.html">POP UP PARADE</a></li>
+            <li class="btn-nav"><a href="index9.html">SHAMAN KING</a></li>
+            <li class="btn-nav"><a href="index10.html">OTROS</a></li>
+        </ul>
+    </nav>
+
+    <!-- Subtítulo de la línea actual -->
+    <div class="subtitulo-linea">Glitter & Glamours</div>
+	
+    <!-- Galería en Cuadrícula Unificada -->
+    <main class="galeria-grid">
+
+        <!-- Fila 1 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222553_Chrome.jpg" alt="Sailor Moon">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR MOON</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222619_Chrome.jpg" alt="Sailor Mercury">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR MERCURY</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222627_Chrome.jpg" alt="Sailor Mars">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR MARS</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222635_Chrome.jpg" alt="Sailor Jupiter">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR JUPITER</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <!-- Fila 2 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222641_Chrome.jpg" alt="Sailor Venus">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR VENUS</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222700_Chrome.jpg" alt="Sailor Chibi Moon">
+            </div>
+            <div class="info-wrapper">
+                <h3>CHIBI MOON</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222707_Chrome.jpg" alt="Sailor Uranus">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR URANUS</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222715_Chrome.jpg" alt="Sailor Neptune">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR NEPTUNE</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <!-- Fila 3 -->
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src="sailor/Screenshot_20240721_222721_Chrome.jpg" alt="Sailor Pluto">
+            </div>
+            <div class="info-wrapper">
+                <h3>SAILOR PLUTO</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src=".jpg" alt="Figura por definir 1">
+            </div>
+            <div class="info-wrapper">
+                <h3>NUEVA FIGURA A</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src=".jpg" alt="Figura por definir 2">
+            </div>
+            <div class="info-wrapper">
+                <h3>NUEVA FIGURA B</h3>
+                <a class="btn-video" target="_blank" href="">Ver Video</a>
+            </div>
+        </article>
+
+        <article class="tarjeta-figura">
+            <div class="foto-wrapper">
+                <img src=".jpg" alt="Figura por definir 3">
+            </div>
+            <div class="info-wrapper">
+                <h3>NUEVA FIGURA C</h3>
